@@ -1,0 +1,10 @@
+# Save as .github/FUNDING.yml to show a ❤️ Sponsor button on your repository.
+# Fill in the platforms you use and delete the rest.
+github: [your-github-username]      # GitHub Sponsors: up to 4 usernames
+open_collective: your-collective
+ko_fi: your-kofi-username
+buy_me_a_coffee: your-username
+polar: your-polar-org
+liberapay: your-username
+patreon: your-patreon
+custom: ["https://example.com/sponsor"]   # up to 4 links

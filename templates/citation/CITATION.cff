@@ -1,0 +1,20 @@
+# Save as CITATION.cff in the repository root.
+# GitHub then shows a "Cite this repository" button with APA and BibTeX formats.
+# Check it at https://citation-file-format.github.io
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Project Name"
+abstract: "One or two sentences about what the software does."
+authors:
+  - family-names: "Doe"
+    given-names: "Alex"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - name: "Your Organization"
+version: 1.2.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/your-org/your-repo"
+url: "https://example.com"
+keywords:
+  - parsing
+  - developer tools

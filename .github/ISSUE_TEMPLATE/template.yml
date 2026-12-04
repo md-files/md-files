@@ -1,0 +1,25 @@
+name: 🧩 Suggest or fix a template
+description: A file that's missing, a template that could be better, or an outdated detail
+title: 'Template: '
+labels: ['template']
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Which file?
+      placeholder: SECURITY.md, AGENTS.md, a README for CLI tools…
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What's missing or wrong?
+      description: For tool- or GitHub-specific details, please link the official docs.
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to open a pull request for this

@@ -1,0 +1,10 @@
+# Save as .github/ISSUE_TEMPLATE/config.yml
+# Turns off blank issues and points people to the right place before they open one.
+blank_issues_enabled: false
+contact_links:
+  - name: ❓ Ask a question
+    url: https://github.com/your-org/your-repo/discussions
+    about: Questions and help with using the project
+  - name: 🔒 Report a security problem
+    url: https://github.com/your-org/your-repo/security/advisories/new
+    about: Please report vulnerabilities privately, not in a public issue

@@ -1,0 +1,22 @@
+---
+description: Core conventions for the Acme Widgets codebase
+globs:
+alwaysApply: true
+---
+
+<!--
+  Save as .cursor/rules/project.mdc
+  "alwaysApply: true" adds these rules to every Cursor request in this project.
+  For rules that only apply to some files, create another .mdc file with "globs" set (for example "src/**/*.tsx") and alwaysApply: false.
+-->
+
+# Acme Widgets conventions
+
+- Stack: Next.js 15 (App Router), TypeScript strict, PostgreSQL with Drizzle ORM, Tailwind CSS, Vitest.
+- No `any`. Use `unknown` and narrow it.
+- Server-only code lives in `src/server/` and is never imported by client components.
+- Database access only through `src/server/db/queries/`.
+- Reuse components from `src/components/ui/`.
+- Every bug fix gets a test next to the code (`thing.test.ts`).
+- Before finishing: `npm run typecheck && npm test`.
+- Never edit files in `src/server/db/migrations/`; run `npm run db:generate`.

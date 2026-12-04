@@ -1,0 +1,18 @@
+# Save as .github/CODEOWNERS (or CODEOWNERS in the repo root, or docs/CODEOWNERS).
+# Owners are asked to review pull requests that change matching files.
+# The LAST matching pattern wins, so put general rules first and specific ones after.
+
+# Everything, by default
+*                   @your-org/maintainers
+
+# Docs
+/docs/              @your-org/docs-team
+*.md                @your-org/docs-team
+
+# Core code
+/src/parser/        @your-github-username
+/src/cli/           @another-username
+
+# CI and release config: changes need a maintainer
+/.github/           @your-org/maintainers
+/package.json       @your-org/maintainers
